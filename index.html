@@ -1,0 +1,3277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Sanskrutam Women's Hospital Surat — Expert obstetrics, gynaecology, laparoscopy & IVF care led by Dr. Axay B. Jajadiya. Book your appointment today.">
+  <meta name="keywords"
+    content="women hospital surat, gynecologist surat, obstetrics surat, laparoscopy surat, IVF surat, Dr Axay Jajadiya, Sanskrutam hospital">
+  <title>Sanskrutam Women's Hospital – Surat</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    /* ===================== CSS VARIABLES ===================== */
+    :root {
+      --teal: #2ec4b6;
+      --teal-dark: #1a9e92;
+      --teal-deeper: #0d7a70;
+      --teal-pale: #e6faf8;
+      --teal-light: #b2ede8;
+      --white: #ffffff;
+      --charcoal: #1c2b2a;
+      --mid: #4a6462;
+      --soft: #7a9e9c;
+      --accent: #ff8fab;
+      --accent-soft: #ffe0ea;
+      --accent-dark: #d63a6e;
+      --bg: #f0faf9;
+      --card-shadow: 0 8px 32px rgba(46, 196, 182, 0.12);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--bg);
+      color: var(--charcoal);
+      overflow-x: hidden;
+    }
+
+    /* ===================== SCROLLBAR ===================== */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #f0faf9;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--teal);
+      border-radius: 3px;
+    }
+
+    /* ===================== NAV ===================== */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 500;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(46, 196, 182, 0.15);
+      padding: 0 5vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      box-shadow: 0 2px 20px rgba(46, 196, 182, 0.08);
+      transition: all 0.3s;
+    }
+
+    nav.scrolled {
+      height: 62px;
+      box-shadow: 0 4px 28px rgba(46, 196, 182, 0.14);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav-logo img {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .nav-logo-text strong {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      display: block;
+    }
+
+    .nav-logo-text span {
+      font-size: 0.65rem;
+      color: var(--soft);
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--mid);
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: color 0.2s;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -3px;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--teal);
+      transform: scaleX(0);
+      transition: transform 0.2s;
+      border-radius: 2px;
+    }
+
+    .nav-links a:hover {
+      color: var(--teal-dark);
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .nav-cta {
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: white !important;
+      padding: 10px 22px;
+      border-radius: 50px;
+      box-shadow: 0 4px 16px rgba(46, 196, 182, 0.35);
+      transition: all 0.25s !important;
+    }
+
+    .nav-cta::after {
+      display: none !important;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-2px) !important;
+      box-shadow: 0 8px 24px rgba(46, 196, 182, 0.45) !important;
+    }
+
+    .nav-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.4rem;
+      color: var(--teal-dark);
+    }
+
+    /* ===================== HERO ===================== */
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      padding-top: 72px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-particles {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-left {
+      padding: 80px 5vw 80px 7vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      animation: fadeUp 0.9s ease both;
+      position: relative;
+      z-index: 1;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: #c95c7e;
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+      align-self: flex-start;
+      border: 1px solid rgba(255, 143, 171, 0.3);
+    }
+
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: blink 2s infinite;
+    }
+
+    h1.hero-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.6rem, 4.5vw, 4.2rem);
+      line-height: 1.08;
+      font-weight: 700;
+      color: var(--charcoal);
+      margin-bottom: 22px;
+    }
+
+    h1.hero-title em {
+      font-style: italic;
+      color: var(--teal-dark);
+    }
+
+    .hero-sub {
+      font-size: 1rem;
+      color: var(--mid);
+      line-height: 1.85;
+      max-width: 460px;
+      margin-bottom: 40px;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 50px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: white;
+      padding: 14px 34px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.93rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 6px 24px rgba(46, 196, 182, 0.35);
+      transition: all 0.25s;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 32px rgba(46, 196, 182, 0.45);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--teal-dark);
+      padding: 14px 34px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.93rem;
+      text-decoration: none;
+      border: 2px solid var(--teal);
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+
+    .btn-outline:hover {
+      background: var(--teal);
+      color: white;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 36px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(46, 196, 182, 0.18);
+    }
+
+    .stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: var(--mid);
+      margin-top: 3px;
+      font-weight: 500;
+    }
+
+    .hero-right {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      overflow: hidden;
+      animation: fadeRight 1s ease both 0.25s;
+      min-height: 720px;
+    }
+
+    .hero-right-bg {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(160deg, var(--teal) 0%, var(--teal-dark) 50%, #0b635a 100%);
+    }
+
+    .hero-right-dots {
+      position: absolute;
+      inset: 0;
+      opacity: 0.07;
+      background-image: radial-gradient(circle, white 1.5px, transparent 1.5px);
+      background-size: 26px 26px;
+    }
+
+    .doctor-img {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 540px;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+      margin: 0 auto;
+      filter: drop-shadow(0 -10px 40px rgba(0, 0, 0, 0.2));
+    }
+
+    .name-card {
+      position: absolute;
+      bottom: 36px;
+      left: 28px;
+      z-index: 10;
+      background: white;
+      border-radius: 16px;
+      padding: 16px 22px;
+      box-shadow: 0 16px 50px rgba(0, 0, 0, 0.15);
+      min-width: 230px;
+      animation: floatCard 4s ease-in-out infinite;
+    }
+
+    .name-card .doc-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    .name-card .doc-spec {
+      font-size: 0.72rem;
+      color: var(--teal-dark);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .avail-pill {
+      position: absolute;
+      top: 28px;
+      right: 28px;
+      z-index: 10;
+      background: white;
+      border-radius: 50px;
+      padding: 8px 16px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--charcoal);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      animation: floatCard2 5s ease-in-out infinite;
+    }
+
+    .avail-dot {
+      width: 9px;
+      height: 9px;
+      background: #22c55e;
+      border-radius: 50%;
+      animation: blink 1.5s infinite;
+    }
+
+    /* ===================== SECTION COMMON ===================== */
+    .section {
+      padding: 90px 7vw;
+    }
+
+    .section-label {
+      display: inline-block;
+      color: var(--teal-dark);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.9rem, 3vw, 2.8rem);
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    .section-title em {
+      font-style: italic;
+      color: var(--teal-dark);
+    }
+
+    .section-sub {
+      color: var(--mid);
+      font-size: 0.92rem;
+      margin-top: 12px;
+      max-width: 520px;
+      line-height: 1.8;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .section-header .section-sub {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ===================== ABOUT STRIP ===================== */
+    .about-strip {
+      background: var(--teal-pale);
+      padding: 60px 7vw;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 60px;
+      align-items: center;
+      border-top: 1px solid rgba(46, 196, 182, 0.15);
+      border-bottom: 1px solid rgba(46, 196, 182, 0.15);
+    }
+
+    .about-logo-wrap img {
+      width: 160px;
+      height: 160px;
+      border-radius: 24px;
+      object-fit: cover;
+      box-shadow: 0 16px 48px rgba(46, 196, 182, 0.25);
+    }
+
+    .about-text p {
+      color: var(--mid);
+      line-height: 1.85;
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+    }
+
+    .address-box {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: white;
+      border-radius: 14px;
+      padding: 18px 22px;
+      border: 1px solid rgba(46, 196, 182, 0.2);
+      box-shadow: 0 4px 16px rgba(46, 196, 182, 0.08);
+    }
+
+    .address-box strong {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .address-box span {
+      font-size: 0.82rem;
+      color: var(--mid);
+      line-height: 1.6;
+    }
+
+    /* ===================== SERVICES ===================== */
+    .services-section {
+      background: var(--bg);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 20px;
+      padding: 30px 26px;
+      border: 1px solid rgba(46, 196, 182, 0.1);
+      transition: all 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--teal), var(--accent));
+      transform: scaleX(0);
+      transition: transform 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(46, 196, 182, 0.15);
+    }
+
+    .service-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .svc-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      background: var(--teal-pale);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 16px;
+    }
+
+    .service-card h3 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      font-size: 0.83rem;
+      color: var(--mid);
+      line-height: 1.7;
+    }
+
+    /* ===================== DOCTORS ===================== */
+    .doctors-section {
+      background: white;
+    }
+
+    .doctors-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .doctor-card {
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 16px 48px rgba(46, 196, 182, 0.12);
+      border: 1px solid rgba(46, 196, 182, 0.12);
+      transition: transform 0.3s;
+    }
+
+    .doctor-card:nth-child(2) {
+      box-shadow: 0 16px 48px rgba(255, 143, 171, 0.12);
+      border-color: rgba(255, 143, 171, 0.15);
+    }
+
+    .doctor-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .doctor-card-img {
+      height: 300px;
+      overflow: hidden;
+    }
+
+    .doctor-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .doctor-card-body {
+      padding: 26px;
+    }
+
+    .doctor-card-body h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .doctor-spec-teal {
+      color: var(--teal-dark);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .doctor-spec-pink {
+      color: var(--accent-dark);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .doctor-card-body p {
+      color: var(--mid);
+      line-height: 1.8;
+      font-size: 0.86rem;
+      margin-bottom: 18px;
+    }
+
+    .doc-stats {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .doc-stat {
+      background: var(--teal-pale);
+      padding: 10px 14px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .doc-stat-pink {
+      background: var(--accent-soft);
+    }
+
+    .doc-stat .num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+    }
+
+    .doc-stat-pink .num {
+      color: var(--accent-dark);
+    }
+
+    .doc-stat .lbl {
+      font-size: 0.68rem;
+      color: var(--mid);
+      font-weight: 600;
+    }
+
+    /* ===================== VIDEOS ===================== */
+    .videos-section {
+      background: var(--bg);
+    }
+
+    .videos-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .video-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--card-shadow);
+      border: 1px solid rgba(46, 196, 182, 0.1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .video-wrap-card {
+      aspect-ratio: 16/9;
+      background: #000;
+      flex-shrink: 0;
+    }
+
+    .video-wrap-card video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      background: #000;
+    }
+
+    .video-card-label {
+      padding: 16px 20px;
+    }
+
+    .video-card-label h4 {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      line-height: 1.4;
+    }
+
+    .video-card-label span {
+      font-size: 0.75rem;
+      color: var(--soft);
+      margin-top: 4px;
+      display: block;
+    }
+
+    /* ===================== APPOINTMENT ===================== */
+    .appt-section {
+      background: linear-gradient(145deg, var(--teal-dark) 0%, #0a6058 100%);
+      padding: 80px 7vw;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: start;
+    }
+
+    .appt-info {
+      color: white;
+    }
+
+    .appt-info .section-label {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .appt-info h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.9rem, 3vw, 2.6rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .appt-info h2 em {
+      font-style: italic;
+      color: var(--teal-light);
+    }
+
+    .appt-info>p {
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.92rem;
+      line-height: 1.8;
+      margin-bottom: 28px;
+    }
+
+    .appt-feats {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .appt-feat {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .appt-feat-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.05rem;
+      flex-shrink: 0;
+    }
+
+    .appt-feat strong {
+      display: block;
+      color: white;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .appt-feat span {
+      font-size: 0.76rem;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .appt-form-card {
+      background: white;
+      border-radius: 24px;
+      padding: 38px 34px;
+      box-shadow: 0 24px 72px rgba(0, 0, 0, 0.18);
+    }
+
+    .appt-form-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      color: var(--charcoal);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 13px;
+    }
+
+    .form-full {
+      grid-column: 1/-1;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .form-group label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--soft);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      border: 1.5px solid rgba(0, 0, 0, 0.09);
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.87rem;
+      color: var(--charcoal);
+      background: #f8fffe;
+      outline: none;
+      transition: all 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--teal);
+      background: white;
+      box-shadow: 0 0 0 3px rgba(46, 196, 182, 0.12);
+    }
+
+    .slot-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .slot-btn {
+      padding: 8px 6px;
+      border: 1.5px solid rgba(46, 196, 182, 0.3);
+      border-radius: 8px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      background: white;
+      color: var(--teal-dark);
+      text-align: center;
+    }
+
+    .slot-btn.selected {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: white;
+    }
+
+    .slot-btn.booked {
+      background: #f5f5f5;
+      border-color: #ddd;
+      color: #aaa;
+      cursor: not-allowed;
+      text-decoration: line-through;
+    }
+
+    .slot-btn:not(.booked):not(.selected):hover {
+      border-color: var(--teal);
+      background: var(--teal-pale);
+    }
+
+    .form-submit {
+      width: 100%;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 14px;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 16px;
+      transition: all 0.25s;
+      box-shadow: 0 6px 20px rgba(46, 196, 182, 0.3);
+    }
+
+    .form-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(46, 196, 182, 0.4);
+    }
+
+    .booking-success {
+      display: none;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    .booking-success .check {
+      font-size: 3rem;
+      margin-bottom: 12px;
+    }
+
+    .booking-success h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      margin-bottom: 8px;
+    }
+
+    .booking-success p {
+      font-size: 0.87rem;
+      color: var(--mid);
+      line-height: 1.7;
+    }
+
+    /* ===================== CONTACT ===================== */
+    .contact-section {
+      background: white;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-info-items {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--teal-pale);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .contact-item strong {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      margin-bottom: 3px;
+    }
+
+    .contact-item span,
+    .contact-item a {
+      font-size: 0.84rem;
+      color: var(--mid);
+      text-decoration: none;
+      line-height: 1.6;
+      display: block;
+    }
+
+    .contact-item a:hover {
+      color: var(--teal-dark);
+    }
+
+    .map-embed {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--card-shadow);
+      border: 1px solid rgba(46, 196, 182, 0.15);
+      background: linear-gradient(160deg, rgba(46, 196, 182, 0.12), rgba(255, 255, 255, 0.98));
+    }
+
+    .map-link-card {
+      min-height: 360px;
+      padding: 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+      text-decoration: none;
+      color: var(--charcoal);
+      background:
+        radial-gradient(circle at top right, rgba(46, 196, 182, 0.25), transparent 34%),
+        radial-gradient(circle at bottom left, rgba(255, 143, 171, 0.18), transparent 28%),
+        linear-gradient(160deg, rgba(255, 255, 255, 0.96), rgba(230, 250, 248, 0.95));
+    }
+
+    .map-link-card:hover {
+      background:
+        radial-gradient(circle at top right, rgba(46, 196, 182, 0.32), transparent 36%),
+        radial-gradient(circle at bottom left, rgba(255, 143, 171, 0.22), transparent 30%),
+        linear-gradient(160deg, rgba(255, 255, 255, 1), rgba(230, 250, 248, 1));
+    }
+
+    .map-link-badge {
+      align-self: flex-start;
+      background: rgba(46, 196, 182, 0.14);
+      color: var(--teal-dark);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .map-link-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      line-height: 1.1;
+    }
+
+    .map-link-card p {
+      font-size: 0.96rem;
+      line-height: 1.8;
+      color: var(--mid);
+      max-width: 420px;
+    }
+
+    .map-link-cta {
+      color: var(--teal-dark);
+      font-weight: 800;
+      font-size: 0.92rem;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .social-link {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: opacity 0.2s;
+    }
+
+    .social-link:hover {
+      opacity: 0.8;
+      transform: translateY(-2px);
+    }
+
+    /* ===================== EMERGENCY ===================== */
+    .emergency-bar {
+      background: linear-gradient(90deg, #d63031, #e84393);
+      padding: 20px 7vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .emerg-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .emerg-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(255, 255, 255, 0.18);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+    }
+
+    .emerg-left strong {
+      display: block;
+      color: white;
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
+
+    .emerg-left span {
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 0.8rem;
+    }
+
+    .emerg-call {
+      color: white;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    /* ===================== FOOTER ===================== */
+    footer {
+      background: var(--charcoal);
+      color: rgba(255, 255, 255, 0.65);
+      padding: 56px 7vw 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 44px;
+      margin-bottom: 44px;
+      padding-bottom: 44px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-logo-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .footer-logo-row img {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .footer-logo-row span {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: white;
+    }
+
+    .footer-brand p {
+      font-size: 0.83rem;
+      line-height: 1.8;
+      max-width: 270px;
+      margin-bottom: 16px;
+    }
+
+    .footer-addr {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 0.81rem;
+      line-height: 1.7;
+    }
+
+    footer h4 {
+      color: white;
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    footer ul {
+      list-style: none;
+    }
+
+    footer ul li {
+      margin-bottom: 8px;
+    }
+
+    footer ul li a {
+      color: rgba(255, 255, 255, 0.55);
+      text-decoration: none;
+      font-size: 0.83rem;
+      transition: color 0.2s;
+    }
+
+    footer ul li a:hover {
+      color: var(--teal);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.78rem;
+    }
+
+    .footer-bottom a {
+      color: rgba(255, 255, 255, 0.4);
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    .footer-bottom a:hover {
+      color: var(--teal);
+    }
+
+    /* ===================== ADMIN PANEL ===================== */
+    .admin-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .admin-overlay.active {
+      display: flex;
+    }
+
+    .admin-modal {
+      background: white;
+      border-radius: 24px;
+      width: 96vw;
+      max-width: 1100px;
+      max-height: 92vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 40px 100px rgba(0, 0, 0, 0.35);
+    }
+
+    .admin-header {
+      background: linear-gradient(135deg, var(--teal-dark), #0a6058);
+      color: white;
+      padding: 22px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .admin-header h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+
+    .admin-header-btns {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .admin-close-btn {
+      background: rgba(255, 255, 255, 0.15);
+      border: none;
+      color: white;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+    }
+
+    .admin-close-btn:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .admin-login {
+      padding: 48px;
+      max-width: 400px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .admin-login h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .admin-login p {
+      color: var(--mid);
+      font-size: 0.87rem;
+      margin-bottom: 28px;
+    }
+
+    .admin-login input {
+      width: 100%;
+      border: 1.5px solid rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+      outline: none;
+      transition: all 0.2s;
+    }
+
+    .admin-login input:focus {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(46, 196, 182, 0.12);
+    }
+
+    .admin-login-btn {
+      width: 100%;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 13px;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      margin-top: 4px;
+      transition: all 0.25s;
+    }
+
+    .admin-login-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(46, 196, 182, 0.35);
+    }
+
+    .admin-body {
+      display: flex;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    .admin-sidebar {
+      width: 200px;
+      background: #f8fffe;
+      border-right: 1px solid rgba(46, 196, 182, 0.12);
+      padding: 20px 0;
+      flex-shrink: 0;
+    }
+
+    .admin-nav-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 20px;
+      cursor: pointer;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--mid);
+      transition: all 0.2s;
+      border-left: 3px solid transparent;
+    }
+
+    .admin-nav-item.active {
+      color: var(--teal-dark);
+      background: var(--teal-pale);
+      border-left-color: var(--teal);
+    }
+
+    .admin-nav-item:hover:not(.active) {
+      background: #f0faf9;
+      color: var(--teal-dark);
+    }
+
+    .admin-content {
+      flex: 1;
+      overflow-y: auto;
+      padding: 24px;
+    }
+
+    .admin-tab {
+      display: none;
+    }
+
+    .admin-tab.active {
+      display: block;
+    }
+
+    .dash-cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .dash-card {
+      background: white;
+      border-radius: 14px;
+      padding: 18px;
+      border: 1px solid rgba(46, 196, 182, 0.1);
+      box-shadow: 0 4px 16px rgba(46, 196, 182, 0.06);
+    }
+
+    .dash-card .dc-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+    }
+
+    .dash-card .dc-label {
+      font-size: 0.76rem;
+      color: var(--mid);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .admin-table-wrap {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(46, 196, 182, 0.06);
+      border: 1px solid rgba(46, 196, 182, 0.1);
+    }
+
+    .admin-table-header {
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(46, 196, 182, 0.1);
+    }
+
+    .admin-table-header h4 {
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .admin-filter {
+      display: flex;
+      gap: 8px;
+    }
+
+    .admin-filter select,
+    .admin-filter input {
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.78rem;
+      outline: none;
+      color: var(--charcoal);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--soft);
+      padding: 11px 16px;
+      text-align: left;
+      background: #f8fffe;
+    }
+
+    td {
+      font-size: 0.82rem;
+      padding: 11px 16px;
+      color: var(--charcoal);
+      border-top: 1px solid rgba(46, 196, 182, 0.07);
+    }
+
+    tr:hover td {
+      background: #f8fffe;
+    }
+
+    .status-badge {
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.7rem;
+      font-weight: 700;
+    }
+
+    .status-pending {
+      background: #fff7e0;
+      color: #b07800;
+    }
+
+    .status-confirmed {
+      background: #e6faf8;
+      color: var(--teal-deeper);
+    }
+
+    .status-rejected {
+      background: #ffe0ea;
+      color: var(--accent-dark);
+    }
+
+    .action-btn {
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s;
+      margin-right: 4px;
+    }
+
+    .btn-confirm {
+      background: var(--teal-pale);
+      color: var(--teal-deeper);
+    }
+
+    .btn-confirm:hover {
+      background: var(--teal);
+      color: white;
+    }
+
+    .btn-reject {
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+    }
+
+    .btn-reject:hover {
+      background: var(--accent);
+      color: white;
+    }
+
+    .btn-delete {
+      background: #f5f5f5;
+      color: #999;
+    }
+
+    .btn-delete:hover {
+      background: #ff5757;
+      color: white;
+    }
+
+    .add-doctor-form {
+      background: white;
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 4px 16px rgba(46, 196, 182, 0.06);
+      border: 1px solid rgba(46, 196, 182, 0.1);
+      margin-bottom: 20px;
+    }
+
+    .add-doctor-form h4 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .add-doctor-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+    }
+
+    /* ===================== CHATBOT ===================== */
+    .chatbot-fab {
+      position: fixed;
+      bottom: 100px;
+      right: 28px;
+      z-index: 900;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 24px rgba(46, 196, 182, 0.5);
+      animation: fabPulse 2.5s infinite;
+      transition: all 0.3s;
+      font-size: 1.5rem;
+    }
+
+    .chatbot-fab:hover {
+      transform: scale(1.1);
+    }
+
+    .chatbot-window {
+      display: none;
+      position: fixed;
+      bottom: 170px;
+      right: 28px;
+      z-index: 900;
+      width: 360px;
+      height: 480px;
+      background: white;
+      border-radius: 24px;
+      box-shadow: 0 24px 72px rgba(0, 0, 0, 0.18);
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid rgba(46, 196, 182, 0.15);
+      animation: chatSlideUp 0.3s ease;
+    }
+
+    .chatbot-window.open {
+      display: flex;
+    }
+
+    .chatbot-header {
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: white;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .chatbot-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+
+    .chatbot-header-info strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .chatbot-header-info span {
+      font-size: 0.72rem;
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    .chatbot-close {
+      margin-left: auto;
+      background: none;
+      border: none;
+      color: white;
+      cursor: pointer;
+      font-size: 1.1rem;
+      opacity: 0.8;
+    }
+
+    .chatbot-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .chat-msg {
+      max-width: 80%;
+      padding: 10px 14px;
+      border-radius: 16px;
+      font-size: 0.83rem;
+      line-height: 1.6;
+    }
+
+    .chat-msg.bot {
+      background: var(--teal-pale);
+      color: var(--charcoal);
+      border-bottom-left-radius: 4px;
+      align-self: flex-start;
+    }
+
+    .chat-msg.user {
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: white;
+      border-bottom-right-radius: 4px;
+      align-self: flex-end;
+    }
+
+    .chat-msg.typing {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+      padding: 12px 16px;
+    }
+
+    .typing-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--teal);
+      border-radius: 50%;
+      animation: typingBounce 1.4s infinite;
+    }
+
+    .typing-dot:nth-child(2) {
+      animation-delay: 0.2s;
+    }
+
+    .typing-dot:nth-child(3) {
+      animation-delay: 0.4s;
+    }
+
+    .chatbot-quick {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding: 8px 16px;
+      border-top: 1px solid rgba(46, 196, 182, 0.1);
+    }
+
+    .quick-btn {
+      padding: 5px 12px;
+      border: 1.5px solid rgba(46, 196, 182, 0.3);
+      border-radius: 20px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      background: white;
+      color: var(--teal-dark);
+      cursor: pointer;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+
+    .quick-btn:hover {
+      background: var(--teal-pale);
+      border-color: var(--teal);
+    }
+
+    .chatbot-input-row {
+      display: flex;
+      gap: 8px;
+      padding: 12px 16px;
+      border-top: 1px solid rgba(46, 196, 182, 0.1);
+    }
+
+    .chatbot-input {
+      flex: 1;
+      border: 1.5px solid rgba(46, 196, 182, 0.2);
+      border-radius: 20px;
+      padding: 9px 14px;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.83rem;
+      outline: none;
+      transition: all 0.2s;
+    }
+
+    .chatbot-input:focus {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(46, 196, 182, 0.1);
+    }
+
+    .chatbot-send {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 0.95rem;
+      transition: all 0.2s;
+      flex-shrink: 0;
+    }
+
+    .chatbot-send:hover {
+      transform: scale(1.1);
+    }
+
+    /* ===================== FLOATING BUTTONS ===================== */
+    .whatsapp-fab {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 900;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 1.6rem;
+      box-shadow: 0 6px 24px rgba(37, 211, 102, 0.5);
+      animation: waPulse 2.5s infinite;
+      transition: all 0.3s;
+    }
+
+    .whatsapp-fab:hover {
+      transform: scale(1.1);
+    }
+
+    .scroll-top {
+      position: fixed;
+      bottom: 28px;
+      left: 28px;
+      z-index: 900;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: white;
+      border: 2px solid var(--teal);
+      color: var(--teal-dark);
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 16px rgba(46, 196, 182, 0.2);
+      opacity: 0;
+      transition: all 0.3s;
+      pointer-events: none;
+    }
+
+    .scroll-top.visible {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .admin-trigger {
+      position: fixed;
+      bottom: 170px;
+      left: 28px;
+      z-index: 900;
+      background: var(--charcoal);
+      color: rgba(255, 255, 255, 0.8);
+      border: none;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 0.73rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+      transition: all 0.2s;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .admin-trigger:hover {
+      background: #2a3b3a;
+      color: white;
+    }
+
+    /* ===================== KEYFRAMES ===================== */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeRight {
+      from {
+        opacity: 0;
+        transform: translateX(24px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes blink {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.3;
+      }
+    }
+
+    @keyframes floatCard {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    @keyframes floatCard2 {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(9px);
+      }
+    }
+
+    @keyframes waPulse {
+
+      0%,
+      100% {
+        box-shadow: 0 6px 24px rgba(37, 211, 102, 0.5);
+      }
+
+      50% {
+        box-shadow: 0 6px 36px rgba(37, 211, 102, 0.85);
+        transform: scale(1.06);
+      }
+    }
+
+    @keyframes fabPulse {
+
+      0%,
+      100% {
+        box-shadow: 0 6px 24px rgba(46, 196, 182, 0.5);
+      }
+
+      50% {
+        box-shadow: 0 6px 36px rgba(46, 196, 182, 0.85);
+        transform: scale(1.06);
+      }
+    }
+
+    @keyframes chatSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes typingBounce {
+
+      0%,
+      60%,
+      100% {
+        transform: translateY(0);
+      }
+
+      30% {
+        transform: translateY(-6px);
+      }
+    }
+
+    @keyframes particleFloat {
+      0% {
+        transform: translateY(100vh) translateX(0) rotate(0deg);
+        opacity: 0;
+      }
+
+      10% {
+        opacity: 1;
+      }
+
+      90% {
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateY(-100px) translateX(var(--drift)) rotate(720deg);
+        opacity: 0;
+      }
+    }
+
+    /* ===================== RESPONSIVE ===================== */
+    @media (max-width:960px) {.hero {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-right {
+        min-height: 540px;
+      }
+
+      .about-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .doctors-grid {
+        grid-template-columns: 1fr;
+        max-width: 460px;
+      }
+
+      .videos-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .appt-section {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .dash-cards {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .add-doctor-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .nav-menu-btn {
+        display: block;
+      }
+    }
+
+    @media (max-width:600px) {
+      .hero-right {
+        min-height: 420px;
+      }
+
+      .doctor-img {
+        max-width: 420px;
+      }
+
+      .videos-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .dash-cards {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .chatbot-window {
+        width: calc(100vw - 40px);
+        right: 20px;
+      }
+
+      .add-doctor-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Mobile nav overlay */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: white;
+      z-index: 490;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+    }
+
+    .mobile-nav.open {
+      display: flex;
+    }
+
+    .mobile-nav a {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .mobile-nav a:hover {
+      color: var(--teal-dark);
+    }
+
+    .mobile-nav-close {
+      position: absolute;
+      top: 24px;
+      right: 28px;
+      background: none;
+      border: none;
+      font-size: 1.6rem;
+      cursor: pointer;
+      color: var(--mid);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav id="mainNav">
+    <div class="nav-logo">
+      <img src="logo.webp" alt="Sanskrutam Logo">
+      <div class="nav-logo-text">
+        <strong>Sanskrutam Women's Hospital</strong>
+        <span>Surat, Gujarat</span>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#videos">Videos</a>
+      <a href="#contact">Contact</a>
+      <a href="#appointment" class="nav-cta">Book Appointment</a>
+    </div>
+    <button class="nav-menu-btn" onclick="toggleMobileNav()">☰</button>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav-close" onclick="toggleMobileNav()">✕</button>
+    <a href="#about" onclick="toggleMobileNav()">About</a>
+    <a href="#services" onclick="toggleMobileNav()">Services</a>
+    <a href="#doctors" onclick="toggleMobileNav()">Doctors</a>
+    <a href="#videos" onclick="toggleMobileNav()">Videos</a>
+    <a href="#contact" onclick="toggleMobileNav()">Contact</a>
+    <a href="#appointment" onclick="toggleMobileNav()" style="color:var(--teal-dark);">Book Appointment</a>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <canvas class="hero-particles" id="particleCanvas"></canvas>
+    <div class="hero-left">
+      <div class="badge">
+        <div class="badge-dot"></div>🌸 Women's Specialist Hospital — Surat
+      </div>
+      <h1 class="hero-title">Care Built<br>Around <em>You</em></h1>
+      <p class="hero-sub">Specialized obstetrics, gynaecology, laparoscopy & IVF care delivered with warmth, precision
+        and compassion. Your journey to health starts here.</p>
+      <div class="hero-btns">
+        <a href="#appointment" class="btn-primary">Book Appointment</a>
+        <a href="#services" class="btn-outline">Explore Services</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">7500+</div>
+          <div class="stat-label">Deliveries</div>
+        </div>
+        <div>
+          <div class="stat-num">7yr+</div>
+          <div class="stat-label">Experience</div>
+        </div>
+        <div>
+          <div class="stat-num">2500+</div>
+          <div class="stat-label">Laparoscopies</div>
+        </div>
+        <div>
+          <div class="stat-num">98%</div>
+          <div class="stat-label">Satisfaction</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-right-bg"></div>
+      <div class="hero-right-dots"></div>
+      <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);">
+        <div
+          style="width:500px;height:500px;border:1px solid rgba(255,255,255,0.1);border-radius:50%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);">
+        </div>
+        <div
+          style="width:340px;height:340px;border:1px solid rgba(255,255,255,0.18);border-radius:50%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);">
+        </div>
+      </div>
+      <img src="Dr. axay .jpeg" alt="Dr. Axay B. Jajadiya" class="doctor-img">
+      <div class="name-card">
+        <div class="doc-name">Dr. Axay B. Jajadiya</div>
+        <div class="doc-spec">Obstetrics & Gynaec · Adv. Laparoscopic Surgeon</div>
+      </div>
+      <div class="avail-pill">
+        <div class="avail-dot"></div> Available Today
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <div class="about-strip" id="about">
+    <div class="about-logo-wrap" style="display:flex;align-items:center;justify-content:center;">
+      <img src="logo.webp" alt="Sanskrutam Logo"
+        style="width:160px;height:160px;border-radius:24px;object-fit:cover;box-shadow:0 16px 48px rgba(46,196,182,0.25);">
+    </div>
+    <div class="about-text">
+      <div class="section-label">About Us</div>
+      <h2 class="section-title">Dedicated to <em>Women's Health</em> & Wellbeing</h2>
+      <p style="margin-top:14px;">Sanskrutam Women's Hospital is a trusted specialty centre in Surat committed to
+        providing exceptional maternity, gynaecological and surgical care. Led by Dr. Axay B. Jajadiya, our team
+        combines advanced laparoscopic techniques with genuine compassion.</p>
+      <p><strong>Mission:</strong> To deliver world-class women's healthcare with empathy, innovation, and
+        integrity.<br><strong>Vision:</strong> To be Surat's most trusted destination for every stage of a woman's
+        health journey.</p>
+      <div class="address-box">
+        <span style="font-size:1.4rem;margin-top:2px;">📍</span>
+        <div>
+          <strong>Our Location</strong>
+          <span>2nd Floor, Sarthana Business Hub, Above Zudio,<br>Sarthana Jakatnaka, Surat – 395006, Gujarat,
+            INDIA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="section services-section" id="services">
+    <div class="section-header">
+      <div class="section-label">What We Offer</div>
+      <h2 class="section-title">Specialist <em>Women's</em> Services</h2>
+      <p class="section-sub">From your first prenatal visit to advanced laparoscopic surgery, we cover every stage of a
+        woman's health journey.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="svc-icon">🧬</div>
+        <h3>IVF & Fertility Treatment</h3>
+        <p>Advanced In Vitro Fertilization and fertility counselling with personalised protocols for the best possible
+          outcomes.</p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">🩺</div>
+        <h3>Gynaecology</h3>
+        <p>Comprehensive diagnosis and treatment for PCOS, fibroids, endometriosis, menstrual disorders and more.</p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">🤰</div>
+        <h3>Maternity & Obstetrics</h3>
+        <p>Complete antenatal, intrapartum and postnatal care ensuring safe, comfortable and memorable births.</p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">🔬</div>
+        <h3>Sonography & Imaging</h3>
+        <p>High-resolution obstetric and gynaecological ultrasound for accurate diagnosis and fetal monitoring.</p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">⚕️</div>
+        <h3>Advanced Laparoscopy</h3>
+        <p>Minimally invasive keyhole surgeries — hysterectomy, myomectomy, cystectomy — for faster recovery and minimal
+          scarring.</p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">🌸</div>
+        <h3>Garbh Sanskar</h3>
+        <p>Holistic prenatal wellness through Garbhasanskar — nurturing the bond between mother and baby through ancient
+          wisdom and modern guidance.</p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">👶</div>
+        <h3>High-Risk Pregnancy</h3>
+        <p>Specialist monitoring and management for high-risk pregnancies ensuring safety for both mother and baby.</p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">💊</div>
+        <h3>Menopause & Hormonal Care</h3>
+        <p>Personalised hormone therapy, menopause management and long-term wellness planning for every stage of life.
+        </p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">🏥</div>
+        <h3>Cervical & Uterine Surgery</h3>
+        <p>Hysterectomy, colposcopy, LEEP and other uterine/cervical procedures using state-of-the-art techniques.</p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">👩‍🎓</div>
+        <h3>Adolescent Health</h3>
+        <p>Comprehensive care for teenage girls, addressing puberty, menstrual health, and overall well-being.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DOCTORS ===================== -->
+  <section class="section doctors-section" id="doctors">
+    <div class="section-header">
+      <div class="section-label">Meet Our Specialists</div>
+      <h2 class="section-title">Expert Care You Can <em>Trust</em></h2>
+      <p class="section-sub">Our dedicated physicians bring years of specialised experience and a patient-first approach
+        to every consultation.</p>
+    </div>
+    <div class="doctors-grid">
+      <div class="doctor-card">
+        <div class="doctor-card-img"><img src="Dr. axay .jpeg" alt="Dr. Axay B. Jajadiya"></div>
+        <div class="doctor-card-body">
+          <h3>Dr. Axay B. Jajadiya</h3>
+          <p class="doctor-spec-teal">Obstetrics & Gynaec Specialist · Adv. Laparoscopic Surgeon</p>
+          <p>Expert in minimally invasive laparoscopic procedures and high-risk pregnancies, delivering over 7500 babies
+            with compassionate care and surgical precision.</p>
+          <div class="doc-stats">
+            <div class="doc-stat">
+              <div class="num">7+</div>
+              <div class="lbl">Yrs Exp.</div>
+            </div>
+            <div class="doc-stat">
+              <div class="num">7500+</div>
+              <div class="lbl">Deliveries</div>
+            </div>
+            <div class="doc-stat">
+              <div class="num">2500+</div>
+              <div class="lbl">Laparoscopies</div>
+            </div>
+          </div>
+          <a href="#appointment" class="btn-primary" style="display:inline-block;">Book Consultation</a>
+        </div>
+      </div>
+      <div class="doctor-card">
+        <div class="doctor-card-img"><img src="Dr. snehal.jpeg" alt="Dr. Snehal A. Jajadiya"></div>
+        <div class="doctor-card-body">
+          <h3>Dr. Snehal A. Jajadiya</h3>
+          <p class="doctor-spec-pink">Garbhvigyan Specialist · Garbhasanskar Trainer</p>
+          <p>Dedicated to holistic prenatal wellness through Garbhasanskar — nurturing the bond between mother and baby
+            through ancient science and modern guidance.</p>
+          <div class="doc-stats">
+            <div class="doc-stat doc-stat-pink">
+              <div class="num" style="font-size:1.2rem;">🌸</div>
+              <div class="lbl">Garbhvigyan</div>
+            </div>
+            <div class="doc-stat doc-stat-pink">
+              <div class="num" style="font-size:1.2rem;">🧘</div>
+              <div class="lbl">Garbhasanskar</div>
+            </div>
+            <div class="doc-stat doc-stat-pink">
+              <div class="num" style="font-size:1.2rem;">💛</div>
+              <div class="lbl">Prenatal Care</div>
+            </div>
+          </div>
+          <a href="#appointment"
+            style="display:inline-block;background:linear-gradient(135deg,var(--accent),#d63a6e);color:white;padding:14px 34px;border-radius:50px;font-weight:700;font-size:0.93rem;text-decoration:none;box-shadow:0 6px 20px rgba(255,143,171,0.35);transition:all 0.25s;">Book
+            Consultation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SUCCESS VIDEOS ===================== -->
+  <section class="section videos-section" id="videos">
+    <div class="section-header">
+      <div class="section-label">Real Stories · Real Care</div>
+      <h2 class="section-title">Patient <em>Success</em> Stories</h2>
+      <p class="section-sub">Watch real stories from our patients — their journeys, recoveries, and new beginnings at
+        Sanskrutam Women's Hospital.</p>
+    </div>
+    <div class="videos-grid">
+      <div class="video-card">
+        <div class="video-wrap-card">
+          <video controls preload="metadata">
+            <source
+              src="Video 1.MOV"
+              type="video/mp4">
+          </video>
+        </div>
+        <div class="video-card-label">
+          <h4>સફળ cesarean birth of boy</h4>
+          <span>after a long wait baby boy in family</span>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-wrap-card">
+          <video controls preload="metadata">
+            <source
+              src="Video 2.MOV"
+              type="video/mp4">
+          </video>
+        </div>
+        <div class="video-card-label">
+          <h4>sucessful cesarean birth</h4>
+          <span>Surgical Excellence</span>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-wrap-card">
+          <video controls preload="metadata">
+            <source
+              src="Video 3.MOV"
+              type="video/mp4">
+          </video>
+        </div>
+        <div class="video-card-label">
+          <h4>another successful delivery</h4>
+          <span>Maternity Success Story</span>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-wrap-card">
+          <video controls preload="metadata">
+            <source
+              src="Video 4.MOV"
+              type="video/mp4">
+          </video>
+        </div>
+        <div class="video-card-label">
+          <h4>cesarean birth @ Sanskrutam women's hospital</h4>
+          <span>Successful Surgical Outcome</span>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-wrap-card">
+          <video controls preload="metadata">
+            <source
+              src="Video 5.mp4"
+              type="video/mp4">
+          </video>
+        </div>
+        <div class="video-card-label">
+          <h4>laparoscopic surgery total laparoscopic hysterectomy story</h4>
+          <span>Advanced Laparoscopy</span>
+        </div>
+      </div>
+      
+      <div class="video-card">
+        <div class="video-wrap-card">
+          <video controls preload="metadata">
+            <source
+              src="Video 6.MP4"
+              type="video/mp4">
+          </video>
+        </div>
+        <div class="video-card-label">
+          <h4>patient success story of successful vaginal birth</h4>
+          <span>Maternity Care Story</span>
+        </div>
+      </div>
+      
+      <div class="video-card">
+        <div class="video-wrap-card">
+          <video controls preload="metadata">
+            <source
+              src="Video 7.mp4"
+              type="video/mp4">
+          </video>
+        </div>
+        <div class="video-card-label">
+          <h4>after a long wait of 7 yrs finally positive outcome</h4>
+          <span>real story of patient Experience</span>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-wrap-card">
+          <video controls preload="metadata">
+            <source src="Video 8.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="video-card-label">
+          <h4>Ganesh Mahotsav at Sanskrutam garbhsanskar class</h4>
+          <span>Community & Culture</span>
+        </div>
+      </div> 
+      
+    </div>
+  </section>
+
+  <!-- ===================== APPOINTMENT ===================== -->
+  <div class="appt-section" id="appointment">
+    <div class="appt-info">
+      <div class="section-label">Book a Visit</div>
+      <h2>Schedule Your <em>Appointment</em></h2>
+      <p>Getting the care you deserve should be simple. Fill out the form and our team will confirm your slot within the
+        hour.</p>
+      <div class="appt-feats">
+        <div class="appt-feat">
+          <div class="appt-feat-icon">📅</div>
+          <div><strong>Flexible Timings</strong><span>Morning, evening & weekend slots available</span></div>
+        </div>
+        <div class="appt-feat">
+          <div class="appt-feat-icon">📱</div>
+          <div><strong>WhatsApp Confirmation</strong><span>Instant booking confirmation on your phone</span></div>
+        </div>
+        <div class="appt-feat">
+          <div class="appt-feat-icon">💳</div>
+          <div><strong>All Insurances Accepted</strong><span>We work with major insurance providers</span></div>
+        </div>
+        <div class="appt-feat">
+          <div class="appt-feat-icon">🔒</div>
+          <div><strong>No Double Bookings</strong><span>Real-time slot availability — always accurate</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="appt-form-card">
+      <div id="bookingForm">
+        <h3>Request Appointment</h3>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" id="fName" placeholder="Priya">
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" id="lName" placeholder="Shah">
+          </div>
+          <div class="form-group">
+            <label>Phone / WhatsApp</label>
+            <input type="tel" id="phone" placeholder="+91 98765 43210">
+          </div>
+          <div class="form-group">
+            <label>Preferred Date</label>
+            <input type="date" id="apptDate" onchange="loadSlots()">
+          </div>
+          <div class="form-group form-full">
+            <label>Select Doctor</label>
+            <select id="docSelect" onchange="loadSlots()">
+              <option value="">Choose Doctor</option>
+              <option value="dr-axay">Dr. Axay B. Jajadiya — Obstetrics & Gynaecology</option>
+              <option value="dr-snehal">Dr. Snehal A. Jajadiya — Garbhvigyan & Garbhasanskar</option>
+            </select>
+          </div>
+          <div class="form-group form-full">
+            <label>Service / Reason</label>
+            <select id="serviceSelect">
+              <option value="">Select Service</option>
+              <option>Antenatal / Maternity Checkup</option>
+              <option>Gynaecology Consultation</option>
+              <option>Laparoscopic Surgery Consultation</option>
+              <option>High-Risk Pregnancy</option>
+              <option>IVF / Fertility Counselling</option>
+              <option>Garbh Sanskar Session</option>
+              <option>Sonography</option>
+              <option>General Women's Health</option>
+            </select>
+          </div>
+          <div class="form-group form-full" id="slotsGroup" style="display:none;">
+            <label>Available Time Slots</label>
+            <div class="slot-grid" id="slotGrid"></div>
+          </div>
+          <input type="hidden" id="selectedSlot" value="">
+        </div>
+        <button class="form-submit" onclick="submitBooking()">Confirm Appointment via WhatsApp</button>
+      </div>
+      <div class="booking-success" id="bookingSuccess">
+        <div class="check">✅</div>
+        <h4>Appointment Requested!</h4>
+        <p>Your appointment request has been sent to our team via WhatsApp. We'll confirm your slot within the
+          hour.<br><br>Please save our number: <strong>+91 95860 00966</strong></p>
+        <button class="btn-primary" style="margin-top:18px;" onclick="resetForm()">Book Another</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section contact-section" id="contact">
+    <div class="section-header">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title">Visit or <em>Contact</em> Us</h2>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-info-items">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <span>2nd Floor, Sarthana Business Hub, Above Zudio,<br>Sarthana Jakatnaka, Surat – 395006, Gujarat,
+                INDIA</span>
+              <a href="https://maps.app.goo.gl/idV5h5Wowoa1z91U9" target="_blank" rel="noopener noreferrer">Open in Google Maps →</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:+919586000966">+91 95860 00966</a>
+              <a href="https://wa.me/919586000966" target="_blank">WhatsApp Chat →</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <strong>Clinic Hours</strong>
+              <span>Mon – Sat: 10:00 AM – 1:00 PM & 5:00 PM – 8:00 PM</span>
+              <span>Sunday: By Appointment Only</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🚨</div>
+            <div>
+              <strong>Emergency</strong>
+              <span>24/7 on-call team for obstetric emergencies</span>
+              <a href="tel:+919586000966" style="color:var(--accent-dark);font-weight:700;">Call Emergency: +91 95860
+                00966</a>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="https://www.instagram.com/sanskrutam_womens_hospital/" target="_blank" class="social-link"
+            style="background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);">📸</a>
+          <a href="https://www.facebook.com/people/Sanskrutam-womens-hospital/61576018864211/" target="_blank"
+            class="social-link" style="background:#1877f2;color:white;font-weight:700;font-size:0.9rem;">f</a>
+          <a href="https://wa.me/919586000966" target="_blank" class="social-link" style="background:#25d366;">💬</a>
+          <a href="tel:+919586000966" class="social-link" style="background:var(--teal-dark);">📞</a>
+        </div>
+      </div>
+      <div class="map-embed">
+        <a class="map-link-card" href="https://maps.app.goo.gl/idV5h5Wowoa1z91U9" target="_blank" rel="noopener noreferrer">
+          <span class="map-link-badge">Google Maps</span>
+          <h3>Open Our Exact Location</h3>
+          <p>Tap to open Sanskrutam Women's Hospital in Google Maps and get directions directly to the clinic.</p>
+          <span class="map-link-cta">Open Location →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EMERGENCY BAR ===================== -->
+  <div class="emergency-bar">
+    <div class="emerg-left">
+      <div class="emerg-icon">🚨</div>
+      <div>
+        <strong>Obstetric Emergency? We're Here.</strong>
+        <span>On-call team available round the clock for urgent maternity cases</span>
+      </div>
+    </div>
+    <a href="tel:+919586000966" class="emerg-call">📞 +91 95860 00966</a>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img src="logo.webp" alt="Logo">
+          <span>Sanskrutam Women's Hospital</span>
+        </div>
+        <p>Specialized obstetrics and gynaecological care in Surat. Led by Dr. Axay B. Jajadiya — dedicated to
+          compassionate, evidence-based women's healthcare.</p>
+        <div class="footer-addr">
+          <span>📍</span>
+          <span>2nd Floor, Sarthana Business Hub, Above Zudio,<br>Sarthana Jakatnaka, Surat – 395006, Gujarat,
+            INDIA</span>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:18px;">
+          <a href="https://www.instagram.com/sanskrutam_womens_hospital/" target="_blank"
+            style="width:36px;height:36px;background:linear-gradient(135deg,#f09433,#dc2743,#bc1888);border-radius:8px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:0.95rem;"
+            title="Instagram">📸</a>
+          <a href="https://www.facebook.com/people/Sanskrutam-womens-hospital/61576018864211/" target="_blank"
+            style="width:36px;height:36px;background:#1877f2;border-radius:8px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:0.8rem;font-weight:700;color:white;"
+            title="Facebook">f</a>
+          <a href="https://wa.me/919586000966" target="_blank"
+            style="width:36px;height:36px;background:#25d366;border-radius:8px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:0.95rem;"
+            title="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">IVF & Fertility</a></li>
+          <li><a href="#services">Gynaecology</a></li>
+          <li><a href="#services">Maternity Care</a></li>
+          <li><a href="#services">Sonography</a></li>
+          <li><a href="#services">Advanced Laparoscopy</a></li>
+          <li><a href="#services">Garbh Sanskar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919586000966">📞 +91 95860 00966</a></li>
+          <li><a href="https://wa.me/919586000966" target="_blank">💬 WhatsApp Us</a></li>
+          <li><a href="#">🕐 Mon–Sat: 10AM–1PM & 5PM–8PM</a></li>
+          <li><a href="#">🚨 Sun: By Appointment Only</a></li>
+          <li><a href="#appointment">📅 Book Appointment</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Sanskrutam Women's Hospital, Surat. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a><a href="#">Terms</a></span>
+    </div>
+  </footer>
+
+  <!-- ===================== ADMIN PANEL ===================== -->
+  <div class="admin-overlay" id="adminOverlay">
+    <div class="admin-modal">
+      <div class="admin-header">
+        <h2>⚕️ Admin Dashboard</h2>
+        <div class="admin-header-btns">
+          <span id="adminUserLabel" style="font-size:0.82rem;color:rgba(255,255,255,0.7);"></span>
+          <button class="admin-close-btn" onclick="closeAdmin()">✕</button>
+        </div>
+      </div>
+      <!-- LOGIN -->
+      <div id="adminLoginWrap" style="overflow-y:auto;flex:1;display:flex;align-items:center;">
+        <div class="admin-login">
+          <h3>Admin Login</h3>
+          <p>Enter your credentials to access the dashboard.</p>
+          <input type="text" id="adminUser" placeholder="Username" autocomplete="off">
+          <input type="password" id="adminPass" placeholder="Password">
+          <button class="admin-login-btn" onclick="adminLogin()">Login to Dashboard</button>
+          <p style="margin-top:14px;font-size:0.76rem;color:var(--soft);">Demo: admin / admin123</p>
+        </div>
+      </div>
+      <!-- DASHBOARD -->
+      <div id="adminDashWrap" style="display:none;flex:1;overflow:hidden;display:none;flex-direction:row;">
+        <div class="admin-sidebar">
+          <div class="admin-nav-item active" onclick="showAdminTab('dashboard', this)">📊 Dashboard</div>
+          <div class="admin-nav-item" onclick="showAdminTab('appointments', this)">📅 Appointments</div>
+          <div class="admin-nav-item" onclick="showAdminTab('doctors', this)">👨‍⚕️ Doctors</div>
+          <div class="admin-nav-item" onclick="showAdminTab('analytics', this)">📈 Analytics</div>
+          <div class="admin-nav-item"
+            style="margin-top:auto;border-top:1px solid rgba(46,196,182,0.15);padding-top:14px;"
+            onclick="adminLogout()">🚪 Logout</div>
+        </div>
+        <div class="admin-content">
+          <!-- DASHBOARD TAB -->
+          <div class="admin-tab active" id="tab-dashboard">
+            <div class="dash-cards">
+              <div class="dash-card">
+                <div class="dc-num" id="dc-total">0</div>
+                <div class="dc-label">Total Bookings</div>
+              </div>
+              <div class="dash-card">
+                <div class="dc-num" id="dc-pending" style="color:#b07800;">0</div>
+                <div class="dc-label">Pending</div>
+              </div>
+              <div class="dash-card">
+                <div class="dc-num" id="dc-confirmed" style="color:var(--teal-deeper);">0</div>
+                <div class="dc-label">Confirmed</div>
+              </div>
+              <div class="dash-card">
+                <div class="dc-num" id="dc-today">0</div>
+                <div class="dc-label">Today's Appts</div>
+              </div>
+            </div>
+            <div class="admin-table-wrap">
+              <div class="admin-table-header">
+                <h4>Recent Appointments</h4>
+              </div>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Patient</th>
+                    <th>Doctor</th>
+                    <th>Date</th>
+                    <th>Slot</th>
+                    <th>Service</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="recentApptBody"></tbody>
+              </table>
+            </div>
+          </div>
+          <!-- APPOINTMENTS TAB -->
+          <div class="admin-tab" id="tab-appointments">
+            <div class="admin-table-wrap">
+              <div class="admin-table-header">
+                <h4>All Appointments</h4>
+                <div class="admin-filter">
+                  <select id="filterDoctor" onchange="renderAdminTable()">
+                    <option value="">All Doctors</option>
+                    <option value="dr-axay">Dr. Axay</option>
+                    <option value="dr-snehal">Dr. Snehal</option>
+                  </select>
+                  <select id="filterStatus" onchange="renderAdminTable()">
+                    <option value="">All Status</option>
+                    <option value="pending">Pending</option>
+                    <option value="confirmed">Confirmed</option>
+                    <option value="rejected">Rejected</option>
+                  </select>
+                  <input type="date" id="filterDate" onchange="renderAdminTable()">
+                </div>
+              </div>
+              <table>
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Patient</th>
+                    <th>Phone</th>
+                    <th>Doctor</th>
+                    <th>Date</th>
+                    <th>Slot</th>
+                    <th>Service</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="allApptBody"></tbody>
+              </table>
+            </div>
+          </div>
+          <!-- DOCTORS TAB -->
+          <div class="admin-tab" id="tab-doctors">
+            <div class="add-doctor-form">
+              <h4>Add / Edit Doctor</h4>
+              <div class="add-doctor-grid">
+                <div class="form-group"><label>Name</label><input type="text" id="newDocName" placeholder="Dr. Name">
+                </div>
+                <div class="form-group"><label>Specialization</label><input type="text" id="newDocSpec"
+                    placeholder="Specialization"></div>
+                <div class="form-group"><label>Available Days</label><input type="text" id="newDocDays"
+                    placeholder="Mon-Sat"></div>
+              </div>
+              <button class="btn-primary" style="margin-top:14px;padding:10px 24px;font-size:0.87rem;"
+                onclick="addDoctor()">Add Doctor</button>
+            </div>
+            <div class="admin-table-wrap">
+              <div class="admin-table-header">
+                <h4>Doctors List</h4>
+              </div>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Specialization</th>
+                    <th>Available Days</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="doctorsBody"></tbody>
+              </table>
+            </div>
+          </div>
+          <!-- ANALYTICS TAB -->
+          <div class="admin-tab" id="tab-analytics">
+            <div class="dash-cards" style="margin-bottom:20px;">
+              <div class="dash-card">
+                <div class="dc-num" id="an-total">0</div>
+                <div class="dc-label">Total Bookings</div>
+              </div>
+              <div class="dash-card">
+                <div class="dc-num" id="an-confirm-rate" style="color:var(--teal-deeper);">0%</div>
+                <div class="dc-label">Confirm Rate</div>
+              </div>
+              <div class="dash-card">
+                <div class="dc-num" id="an-axay">0</div>
+                <div class="dc-label">Dr. Axay Bookings</div>
+              </div>
+              <div class="dash-card">
+                <div class="dc-num" id="an-snehal">0</div>
+                <div class="dc-label">Dr. Snehal Bookings</div>
+              </div>
+            </div>
+            <div class="admin-table-wrap">
+              <div class="admin-table-header">
+                <h4>Service Popularity</h4>
+              </div>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Service</th>
+                    <th>Bookings</th>
+                    <th>Share</th>
+                  </tr>
+                </thead>
+                <tbody id="analyticsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== AI CHATBOT ===================== -->
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <div class="chatbot-avatar">🌸</div>
+      <div class="chatbot-header-info">
+        <strong>Sanskrutam Assistant</strong>
+        <span>AI-powered hospital helper</span>
+      </div>
+      <button class="chatbot-close" onclick="toggleChatbot()">✕</button>
+    </div>
+    <div class="chatbot-messages" id="chatMessages"></div>
+    <div class="chatbot-quick" id="quickReplies">
+      <button class="quick-btn" onclick="quickAsk('Hospital timings')">⏰ Timings</button>
+      <button class="quick-btn" onclick="quickAsk('Book appointment')">📅 Book Appt</button>
+      <button class="quick-btn" onclick="quickAsk('Services offered')">🏥 Services</button>
+      <button class="quick-btn" onclick="quickAsk('Doctor availability')">👨‍⚕️ Doctors</button>
+    </div>
+    <div class="chatbot-input-row">
+      <input class="chatbot-input" id="chatInput" type="text" placeholder="Ask me anything..."
+        onkeypress="if(event.key==='Enter')sendChat()">
+      <button class="chatbot-send" onclick="sendChat()">➤</button>
+    </div>
+  </div>
+
+  <!-- ===================== FLOATING BUTTONS ===================== -->
+  <button class="chatbot-fab" id="chatbotFab" onclick="toggleChatbot()" title="Chat with our AI assistant">🌸</button>
+  <a href="https://wa.me/919586000966" target="_blank" class="whatsapp-fab" title="Chat on WhatsApp">💬</a>
+  <button class="scroll-top" id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})"
+    title="Back to top">↑</button>
+  <button class="admin-trigger" onclick="openAdmin()">🔐 Admin</button>
+
+  <script>
+    // ===================== DATA STORE =====================
+    const DB = {
+      appointments: JSON.parse(localStorage.getItem('sw_appointments') || '[]'),
+      doctors: JSON.parse(localStorage.getItem('sw_doctors') || JSON.stringify([
+        { id: 'dr-axay', name: 'Dr. Axay B. Jajadiya', spec: 'Obstetrics & Gynaecology · Adv. Laparoscopic Surgeon', days: 'Mon–Sat' },
+        { id: 'dr-snehal', name: 'Dr. Snehal A. Jajadiya', spec: 'Garbhvigyan Specialist · Garbhasanskar Trainer', days: 'Mon–Sat' }
+      ])),
+      save() {
+        localStorage.setItem('sw_appointments', JSON.stringify(this.appointments));
+        localStorage.setItem('sw_doctors', JSON.stringify(this.doctors));
+      }
+    };
+
+    const ALL_SLOTS = ['10:00 AM', '10:30 AM', '11:00 AM', '11:30 AM', '12:00 PM', '12:30 PM', '5:00 PM', '5:30 PM', '6:00 PM', '6:30 PM', '7:00 PM', '7:30 PM'];
+
+    // ===================== NAV =====================
+    window.addEventListener('scroll', () => {
+      document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 60);
+      document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 300);
+    });
+    function toggleMobileNav() {
+      document.getElementById('mobileNav').classList.toggle('open');
+    }
+
+    // ===================== PARTICLES =====================
+    (function initParticles() {
+      const canvas = document.getElementById('particleCanvas');
+      const ctx = canvas.getContext('2d');
+      let particles = [];
+      function resize() { canvas.width = canvas.offsetWidth; canvas.height = canvas.offsetHeight; }
+      resize(); window.addEventListener('resize', resize);
+      for (let i = 0; i < 22; i++) particles.push({ x: Math.random() * canvas.width, y: Math.random() * canvas.height, r: Math.random() * 3 + 1, dx: (Math.random() - 0.5) * 0.5, dy: -(Math.random() * 0.8 + 0.2), alpha: Math.random() * 0.4 + 0.1 });
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach(p => {
+          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(46,196,182,${p.alpha})`; ctx.fill();
+          p.x += p.dx; p.y += p.dy;
+          if (p.y < -10) { p.y = canvas.height + 10; p.x = Math.random() * canvas.width; }
+        });
+        requestAnimationFrame(draw);
+      }
+      draw();
+    })();
+
+    // ===================== SLOTS =====================
+    function loadSlots() {
+      const date = document.getElementById('apptDate').value;
+      const doc = document.getElementById('docSelect').value;
+      if (!date || !doc) { document.getElementById('slotsGroup').style.display = 'none'; return; }
+      document.getElementById('slotsGroup').style.display = 'block';
+      document.getElementById('selectedSlot').value = '';
+      const booked = DB.appointments.filter(a => a.date === date && a.doctor === doc && a.status !== 'rejected').map(a => a.slot);
+      const grid = document.getElementById('slotGrid');
+      grid.innerHTML = ALL_SLOTS.map(slot => {
+        const isBooked = booked.includes(slot);
+        return `<button class="slot-btn ${isBooked ? 'booked' : ''}" onclick="${isBooked ? '' : ''}" ${isBooked ? 'disabled' : ''} data-slot="${slot}" onclick="selectSlot(this,'${slot}')">${slot}</button>`;
+      }).join('');
+      grid.querySelectorAll('.slot-btn:not(.booked)').forEach(btn => btn.addEventListener('click', function () { selectSlot(this, this.dataset.slot); }));
+    }
+    function selectSlot(btn, slot) {
+      document.querySelectorAll('.slot-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      document.getElementById('selectedSlot').value = slot;
+    }
+
+    // ===================== BOOKING =====================
+    function submitBooking() {
+      const fName = document.getElementById('fName').value.trim();
+      const lName = document.getElementById('lName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const date = document.getElementById('apptDate').value;
+      const doc = document.getElementById('docSelect').value;
+      const service = document.getElementById('serviceSelect').value;
+      const slot = document.getElementById('selectedSlot').value;
+      if (!fName || !phone || !date || !doc || !service || !slot) {
+        alert('⚠️ Please fill all fields and select a time slot.');
+        return;
+      }
+      const appt = { id: Date.now(), name: `${fName} ${lName}`, phone, date, doctor: doc, slot, service, status: 'pending', createdAt: new Date().toISOString() };
+      DB.appointments.push(appt);
+      DB.save();
+      const docName = doc === 'dr-axay' ? 'Dr. Axay B. Jajadiya' : 'Dr. Snehal A. Jajadiya';
+      const fmtDate = new Date(date).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+      const msg = `🏥 *New Appointment Request*\n━━━━━━━━━━━━━━━━\n👤 *Name:* ${fName} ${lName}\n📞 *Phone:* ${phone}\n👨‍⚕️ *Doctor:* ${docName}\n📅 *Date:* ${fmtDate}\n⏰ *Slot:* ${slot}\n🩺 *Service:* ${service}\n━━━━━━━━━━━━━━━━\n_Sent from Sanskrutam Women's Hospital website_`;
+      window.open(`https://wa.me/919586000966?text=${encodeURIComponent(msg)}`, '_blank');
+      document.getElementById('bookingForm').style.display = 'none';
+      document.getElementById('bookingSuccess').style.display = 'block';
+    }
+    function resetForm() {
+      document.getElementById('bookingForm').style.display = 'block';
+      document.getElementById('bookingSuccess').style.display = 'none';
+      ['fName', 'lName', 'phone', 'apptDate', 'selectedSlot'].forEach(id => document.getElementById(id).value = '');
+      document.getElementById('docSelect').value = '';
+      document.getElementById('serviceSelect').value = '';
+      document.getElementById('slotsGroup').style.display = 'none';
+    }
+
+    // ===================== ADMIN =====================
+    let adminLoggedIn = false;
+    function openAdmin() { document.getElementById('adminOverlay').classList.add('active'); }
+    function closeAdmin() { document.getElementById('adminOverlay').classList.remove('active'); }
+    function adminLogin() {
+      const u = document.getElementById('adminUser').value;
+      const p = document.getElementById('adminPass').value;
+      if (u === 'Axay' && p === 'Axay@134u') {
+        adminLoggedIn = true;
+        document.getElementById('adminLoginWrap').style.display = 'none';
+        const dw = document.getElementById('adminDashWrap');
+        dw.style.display = 'flex';
+        dw.style.flex = '1';
+        document.getElementById('adminUserLabel').textContent = 'Welcome, Axay';
+        refreshAdminData();
+      } else { alert('❌ Invalid credentials. Try Axay / Axay@134u'); }
+    }
+    function adminLogout() {
+      adminLoggedIn = false;
+      document.getElementById('adminLoginWrap').style.display = 'flex';
+      document.getElementById('adminDashWrap').style.display = 'none';
+      document.getElementById('adminUser').value = '';
+      document.getElementById('adminPass').value = '';
+    }
+    function showAdminTab(tab, el) {
+      document.querySelectorAll('.admin-tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.admin-nav-item').forEach(n => n.classList.remove('active'));
+      document.getElementById('tab-' + tab).classList.add('active');
+      el.classList.add('active');
+      if (tab === 'analytics') renderAnalytics();
+      if (tab === 'doctors') renderDoctors();
+      if (tab === 'appointments') renderAdminTable();
+    }
+    function refreshAdminData() {
+      const appts = DB.appointments;
+      const today = new Date().toISOString().split('T')[0];
+      document.getElementById('dc-total').textContent = appts.length;
+      document.getElementById('dc-pending').textContent = appts.filter(a => a.status === 'pending').length;
+      document.getElementById('dc-confirmed').textContent = appts.filter(a => a.status === 'confirmed').length;
+      document.getElementById('dc-today').textContent = appts.filter(a => a.date === today).length;
+      renderRecentAppts();
+      renderAdminTable();
+      renderDoctors();
+    }
+    function statusBadge(s) {
+      return `<span class="status-badge status-${s}">${s.charAt(0).toUpperCase() + s.slice(1)}</span>`;
+    }
+    function apptRow(a, showNum) {
+      const docLabel = a.doctor === 'dr-axay' ? 'Dr. Axay' : 'Dr. Snehal';
+      return `<tr>
+    ${showNum ? `<td>${a.id}</td>` : ''}
+    <td><strong>${a.name}</strong></td>
+    ${showNum ? `<td>${a.phone}</td>` : ''}
+    <td>${docLabel}</td>
+    <td>${a.date}</td>
+    <td>${a.slot}</td>
+    <td style="max-width:120px;font-size:0.78rem;">${a.service}</td>
+    <td>${statusBadge(a.status)}</td>
+    <td>
+      ${a.status === 'pending' ? `<button class="action-btn btn-confirm" onclick="changeStatus(${a.id},'confirmed')">✓</button><button class="action-btn btn-reject" onclick="changeStatus(${a.id},'rejected')">✗</button>` : ''}
+      <button class="action-btn btn-delete" onclick="deleteAppt(${a.id})">🗑</button>
+    </td>
+  </tr>`;
+    }
+    function renderRecentAppts() {
+      const recent = [...DB.appointments].sort((a, b) => b.id - a.id).slice(0, 8);
+      document.getElementById('recentApptBody').innerHTML = recent.map(a => apptRow(a, false)).join('') || '<tr><td colspan="7" style="text-align:center;color:var(--soft);padding:24px;">No appointments yet.</td></tr>';
+    }
+    function renderAdminTable() {
+      const df = document.getElementById('filterDoctor')?.value || '';
+      const sf = document.getElementById('filterStatus')?.value || '';
+      const dtf = document.getElementById('filterDate')?.value || '';
+      let filtered = DB.appointments;
+      if (df) filtered = filtered.filter(a => a.doctor === df);
+      if (sf) filtered = filtered.filter(a => a.status === sf);
+      if (dtf) filtered = filtered.filter(a => a.date === dtf);
+      filtered = [...filtered].sort((a, b) => b.id - a.id);
+      document.getElementById('allApptBody').innerHTML = filtered.map(a => apptRow(a, true)).join('') || '<tr><td colspan="9" style="text-align:center;color:var(--soft);padding:24px;">No appointments found.</td></tr>';
+    }
+    function changeStatus(id, status) {
+      const appt = DB.appointments.find(a => a.id === id);
+      if (appt) { appt.status = status; DB.save(); refreshAdminData(); }
+    }
+    function deleteAppt(id) {
+      if (!confirm('Delete this appointment?')) return;
+      DB.appointments = DB.appointments.filter(a => a.id !== id);
+      DB.save(); refreshAdminData();
+    }
+    function renderDoctors() {
+      document.getElementById('doctorsBody').innerHTML = DB.doctors.map(d => `
+    <tr><td><strong>${d.name}</strong></td><td>${d.spec}</td><td>${d.days}</td>
+    <td><button class="action-btn btn-delete" onclick="deleteDoctor('${d.id}')">🗑</button></td></tr>
+  `).join('');
+    }
+    function addDoctor() {
+      const name = document.getElementById('newDocName').value.trim();
+      const spec = document.getElementById('newDocSpec').value.trim();
+      const days = document.getElementById('newDocDays').value.trim();
+      if (!name || !spec) { alert('Name and specialization required'); return; }
+      const id = 'doc-' + Date.now();
+      DB.doctors.push({ id, name, spec, days: days || 'Mon-Sat' });
+      DB.save(); renderDoctors();
+      document.getElementById('newDocName').value = '';
+      document.getElementById('newDocSpec').value = '';
+      document.getElementById('newDocDays').value = '';
+      const opt = document.createElement('option');
+      opt.value = id; opt.textContent = name;
+      document.getElementById('docSelect').appendChild(opt);
+    }
+    function deleteDoctor(id) {
+      if (!confirm('Remove this doctor?')) return;
+      DB.doctors = DB.doctors.filter(d => d.id !== id);
+      DB.save(); renderDoctors();
+    }
+    function renderAnalytics() {
+      const appts = DB.appointments;
+      document.getElementById('an-total').textContent = appts.length;
+      const confirmed = appts.filter(a => a.status === 'confirmed').length;
+      document.getElementById('an-confirm-rate').textContent = appts.length ? Math.round(confirmed / appts.length * 100) + '%' : '0%';
+      document.getElementById('an-axay').textContent = appts.filter(a => a.doctor === 'dr-axay').length;
+      document.getElementById('an-snehal').textContent = appts.filter(a => a.doctor === 'dr-snehal').length;
+      const svcMap = {};
+      appts.forEach(a => { svcMap[a.service] = (svcMap[a.service] || 0) + 1; });
+      const sorted = Object.entries(svcMap).sort((a, b) => b[1] - a[1]);
+      document.getElementById('analyticsBody').innerHTML = sorted.map(([s, c]) =>
+        `<tr><td>${s}</td><td>${c}</td><td><div style="height:6px;background:var(--teal-pale);border-radius:3px;"><div style="height:6px;width:${Math.round(c / appts.length * 100)}%;background:var(--teal);border-radius:3px;"></div></div></td></tr>`
+      ).join('') || '<tr><td colspan="3" style="text-align:center;color:var(--soft);padding:20px;">No data yet.</td></tr>';
+    }
+
+    // ===================== AI CHATBOT =====================
+    let chatOpen = false;
+    let chatHistory = [];
+    let chatBotReady = false;
+
+    const SYSTEM_PROMPT = `You are a helpful, warm, and professional AI assistant for Sanskrutam Women's Hospital in Surat, Gujarat, India.
+
+Hospital Details:
+- Name: Sanskrutam Women's Hospital
+- Location: 2nd Floor, Sarthana Business Hub, Above Zudio, Sarthana Jakatnaka, Surat – 395006
+- Phone/WhatsApp: +91 95860 00966
+- Hours: Mon–Sat: 10AM–1PM & 5PM–8PM | Sunday: By Appointment Only
+- Emergency: 24/7 on-call team
+
+Doctors:
+1. Dr. Axay B. Jajadiya — Obstetrics & Gynaec Specialist, Advanced Laparoscopic Surgeon. 7+ years, 7500+ deliveries, 2500+ laparoscopies.
+2. Dr. Snehal A. Jajadiya — Garbhvigyan Specialist & Garbhasanskar Trainer. Holistic prenatal wellness.
+
+Services: IVF & Fertility, Gynaecology, Maternity/Obstetrics, Sonography, Advanced Laparoscopy, Garbh Sanskar, High-Risk Pregnancy, Menopause & Hormonal Care, Cervical & Uterine Surgery.
+
+Guidelines:
+- Be warm, empathetic, and brief (2-4 sentences max unless more detail is needed)
+- For emergencies always say: Call +91 95860 00966 immediately
+- For appointments: direct them to the booking form on the page or WhatsApp +91 95860 00966
+- Never provide specific medical advice — recommend consulting the doctors
+- You may answer in Gujarati/Hindi if the user writes in those languages
+- Always end appointment-related queries with a prompt to book via the form or WhatsApp`;
+
+    function toggleChatbot() {
+      chatOpen = !chatOpen;
+      const win = document.getElementById('chatbotWindow');
+      win.classList.toggle('open', chatOpen);
+      const fab = document.getElementById('chatbotFab');
+      fab.textContent = chatOpen ? '✕' : '🌸';
+      if (chatOpen && chatHistory.length === 0) {
+        addBotMessage("Jai Shree Krishna! 🌸 I'm your Sanskrutam Hospital assistant. I can help with hospital timings, services, doctor info, and appointment booking. How can I assist you today?");
+      }
+    }
+
+    function quickAsk(q) { document.getElementById('chatInput').value = q; sendChat(); }
+
+    function addBotMessage(text, isTyping = false) {
+      const msgs = document.getElementById('chatMessages');
+      if (isTyping) {
+        const div = document.createElement('div');
+        div.className = 'chat-msg bot typing'; div.id = 'typingIndicator';
+        div.innerHTML = '<div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div>';
+        msgs.appendChild(div);
+      } else {
+        const typingEl = document.getElementById('typingIndicator');
+        if (typingEl) typingEl.remove();
+        const div = document.createElement('div');
+        div.className = 'chat-msg bot'; div.textContent = text;
+        msgs.appendChild(div);
+      }
+      msgs.scrollTop = msgs.scrollHeight;
+    }
+    function addUserMessage(text) {
+      const msgs = document.getElementById('chatMessages');
+      const div = document.createElement('div');
+      div.className = 'chat-msg user'; div.textContent = text;
+      msgs.appendChild(div); msgs.scrollTop = msgs.scrollHeight;
+    }
+
+    async function sendChat() {
+      const input = document.getElementById('chatInput');
+      const text = input.value.trim().toLowerCase();
+      if (!text) return;
+      input.value = '';
+      addUserMessage(text);
+      chatHistory.push({ role: 'user', content: text });
+      addBotMessage('', true);
+
+      // Simple AI-like responses based on keywords
+      let replyText = '';
+      if (text.includes('hello') || text.includes('hi') || text.includes('jai') || text.includes('namaste')) {
+        replyText = "Jai Shree Krishna! 🌸 Welcome to Sanskrutam Women's Hospital. How can I help you today?";
+      } else if (text.includes('appointment') || text.includes('book') || text.includes('visit')) {
+        replyText = "To book an appointment, please use the form above or WhatsApp us at +91 95860 00966. We have slots from 10AM-1PM and 5PM-8PM Mon-Sat.";
+      } else if (text.includes('doctor') || text.includes('dr') || text.includes('axay') || text.includes('snehal')) {
+        replyText = "Dr. Axay specializes in Obstetrics, Gynaecology & Laparoscopy (7+ yrs, 7500+ deliveries). Dr. Snehal focuses on Garbhvigyan & Garbhasanskar. Both available Mon-Sat.";
+      } else if (text.includes('emergency') || text.includes('urgent')) {
+        replyText = "🚨 For emergencies, call +91 95860 00966 immediately. Our 24/7 on-call team is ready to help.";
+      } else if (text.includes('timing') || text.includes('hour') || text.includes('open')) {
+        replyText = "We're open Mon-Sat: 10AM-1PM & 5PM-8PM. Sundays by appointment only. Emergency: 24/7.";
+      } else if (text.includes('service') || text.includes('treatment') || text.includes('ivf') || text.includes('laparoscopy')) {
+        replyText = "We offer IVF, Gynaecology, Maternity, Laparoscopy, Sonography, Garbh Sanskar, and more. Please consult our doctors for personalized advice.";
+      } else if (text.includes('location') || text.includes('address') || text.includes('where')) {
+        replyText = "📍 2nd Floor, Sarthana Business Hub, Above Zudio, Sarthana Jakatnaka, Surat – 395006, Gujarat, India.";
+      } else if (text.includes('phone') || text.includes('contact') || text.includes('whatsapp')) {
+        replyText = "📞 Call/WhatsApp: +91 95860 00966. We're here to help!";
+      } else if (text.includes('thank') || text.includes('thanks')) {
+        replyText = "You're welcome! 🌸 If you need anything else, just ask.";
+      } else {
+        replyText = "I'm here to help with hospital info, appointments, and services. For medical advice, please consult our doctors. How else can I assist?";
+      }
+
+      // Simulate typing delay
+      setTimeout(() => {
+        chatHistory.push({ role: 'assistant', content: replyText });
+        addBotMessage(replyText);
+      }, 1000 + Math.random() * 1000);
+    }
+
+    // ===================== INIT =====================
+    document.addEventListener('DOMContentLoaded', () => {
+      // Set min date for appointment
+      const today = new Date().toISOString().split('T')[0];
+      document.getElementById('apptDate').min = today;
+    });
+  </script>
+</body>
+
+</html>
+
+
+
